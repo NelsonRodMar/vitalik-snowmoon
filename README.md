@@ -74,8 +74,8 @@ ebook-convert Snowmoon.epub Snowmoon.pdf \
 ## License
 
 As the author states on the title page, *Snowmoon* is released under the
-**GNU General Public License v3** ([GPL-3.0](LICENSE)). This EPUB edition is a
-derivative work, and the EPUB and PDF are both distributed under the same license.
+**GNU General Public License v3** ([GPL-3.0](LICENSE)). The EPUB and PDF editions are
+derivative works and are distributed under the same license.
 
 From the author's note:
 
